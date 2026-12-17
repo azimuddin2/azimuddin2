@@ -17,7 +17,7 @@
 
 ## 👨‍💻 About Me
 
-Full Stack Developer with 2+ years of experience designing, developing, and deploying scalable web applications using **JavaScript, TypeScript, React.js, Next.js, Node.js, and MongoDB / PostgreSQL**.
+Full Stack Developer with 5+ years of experience designing, developing, and deploying scalable web applications using **JavaScript, TypeScript, React.js, Next.js, Node.js, and MongoDB / PostgreSQL**.
 
 I build REST APIs, real-time features, and responsive user interfaces, and I also teach modern web development to students. I focus on clean code, performance, and user-friendly experiences.
 
